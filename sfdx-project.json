@@ -1,4 +1,3 @@
-
 {
   "packageDirectories": [
     {
@@ -9,5 +8,17 @@
   "name": "Data-360",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "66.0"
+  "sourceApiVersion": "66.0",
+  "plugins": {
+    "customTypes": {
+      "customObjectBinding": {
+        "id": "customobjectbinding",
+        "directoryName": "customObjectBindings",
+        "inFolder": false,
+        "metaFile": false,
+        "suffix": "customObjectBinding",
+        "xmlName": "CustomObjectBinding"
+      }
+    }
+  }
 }
